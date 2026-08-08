@@ -3,7 +3,7 @@
 > Kiến thức Java từ core tới mid-level. Target: hiểu sâu cách Java vận hành, viết code hiệu quả, xử lý concurrent/distributed, và apply design patterns đúng chỗ. 8 Topics, 48 sub-sections.
 
 ## Roadmap tổng quan
-
+JVM, JRE, JDK — Ba tầng khác nhau, developer cần JDK, production cần JRE
 ```text
 Topic 1: JVM & Runtime Internals        ← Máy ảo Java hoạt động thế nào
 Topic 2: OOP & Core Java                ← Nền tảng ngôn ngữ
